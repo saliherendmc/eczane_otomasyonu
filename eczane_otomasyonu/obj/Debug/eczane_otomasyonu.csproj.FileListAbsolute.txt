@@ -1,0 +1,17 @@
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\bin\Debug\eczane_otomasyonu.exe.config
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\bin\Debug\eczane_otomasyonu.exe
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\bin\Debug\eczane_otomasyonu.pdb
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.csproj.AssemblyReference.cache
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmHastalar.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.Properties.Resources.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.csproj.GenerateResource.cache
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.exe
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.pdb
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.exe.config
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmIlaclar.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmLogin.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmMain.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmRecete.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmRaporlar.resources
+C:\Users\MUHARREM\Desktop\uygulama_2025\eczane_otomasyonu\eczane_otomasyonu\obj\Debug\eczane_otomasyonu.FrmKullaniciEkle.resources
